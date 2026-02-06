@@ -1,0 +1,492 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ServiceLocator">
+      <UniqueIdentifier>{5084cbdc-2591-4260-97e6-0316ff529aef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Observer">
+      <UniqueIdentifier>{5aa0a622-2cba-4e76-8ca1-b6e58862fcad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Scene">
+      <UniqueIdentifier>{94eb0726-c77e-473c-9dd2-47aebde30904}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ServiceLocator\Installer">
+      <UniqueIdentifier>{9a894882-1dad-432a-80ae-562537c6cce6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene">
+      <UniqueIdentifier>{f1af7c92-3f31-4291-a01a-60fe29a86de8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject">
+      <UniqueIdentifier>{fb6c170d-1744-4ed9-921b-c95051584d24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject">
+      <UniqueIdentifier>{4fdfe4a4-bc28-43a5-a74b-fc2f08945063}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Map">
+      <UniqueIdentifier>{fab71869-5936-4230-8155-4282332e0e0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Map">
+      <UniqueIdentifier>{613b92cd-cf9f-4790-93d8-4e292d745708}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Texture">
+      <UniqueIdentifier>{ac13971f-8c53-4350-8bae-2bc443ce9f9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Character">
+      <UniqueIdentifier>{dbd1692f-7dd5-487c-a185-e0e2262cf8d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Character\CharacterState">
+      <UniqueIdentifier>{41952561-6935-4a14-91bf-74af6d449801}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject\Character">
+      <UniqueIdentifier>{e3535e36-2331-4f02-9d21-1e66b8fbc46e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject\Character\CharacterState">
+      <UniqueIdentifier>{f716afb9-651b-492d-a15d-903bb31aff6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\UI">
+      <UniqueIdentifier>{145d8d47-3ad9-452d-abe8-758a1aa25733}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\UI">
+      <UniqueIdentifier>{2c60b6a2-7d2f-4e96-9faa-a9906f464cf9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Character\Player">
+      <UniqueIdentifier>{4b15b7cd-cbb0-45d6-9a5b-a42687a0457c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject\Character\Player">
+      <UniqueIdentifier>{f1fe2b66-2db3-44d3-959c-67c2b7fb064d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Character\Enemy">
+      <UniqueIdentifier>{7b546689-f8f4-4d79-9a85-b6616f4fc9a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject\Character\Enemy">
+      <UniqueIdentifier>{5cd1acb8-8b91-42fd-a719-1434382109cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\TurnManager">
+      <UniqueIdentifier>{321ba694-f33a-4b7a-a1cf-0b08a98bc2d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\TurnManager">
+      <UniqueIdentifier>{b6945094-c24e-4944-b37d-b03f4c6babce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\TurnManager\TurnState">
+      <UniqueIdentifier>{2bf3cd40-96cf-4790-a7e4-026b5467f5de}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\TurnManager\TurnState">
+      <UniqueIdentifier>{407223dc-b6c3-4db0-92aa-fd14eea9c333}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Character\CharacterAction">
+      <UniqueIdentifier>{af6e3460-12b5-4a05-974b-f647484d975c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Character\CharacterAction\Move">
+      <UniqueIdentifier>{b587bc52-58ea-443b-a09a-ed37b0a46b86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Character\CharacterAction\Attack">
+      <UniqueIdentifier>{ac05adf8-18b6-413b-9a9b-7b353c4025af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject\Character\CharacterAction">
+      <UniqueIdentifier>{1d8c6711-00bc-490e-af38-bf6da8dcffe0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject\Character\CharacterAction\Move">
+      <UniqueIdentifier>{479abe60-6b9f-4e6b-9944-50fdd1a5cf5d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject\Character\CharacterAction\Attack">
+      <UniqueIdentifier>{ef875e15-d42f-42e7-9252-b99339734e0f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Character\CharacterAction\Damege">
+      <UniqueIdentifier>{69112ff9-2a1b-4acf-8762-57809445ad67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Item">
+      <UniqueIdentifier>{9daf5d2f-bdca-4030-b003-1737e1556a55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Item\FieldItem">
+      <UniqueIdentifier>{8ec91b75-18c4-4570-8e29-71223065065b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Item\InventoryItem">
+      <UniqueIdentifier>{f8a3fdb4-eb18-48b0-b596-42a62a0101d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject\Item">
+      <UniqueIdentifier>{bfb04437-89d5-4808-a5d8-c59e7bcff6ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject\Item\FieldItem">
+      <UniqueIdentifier>{372d5197-9005-4eed-bfc8-00788020f1e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject\Item\InventoryItem">
+      <UniqueIdentifier>{963319fd-9ac0-4658-80b9-11da192056f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GameObject\Character\CharacterAction\Item">
+      <UniqueIdentifier>{2a2a29f3-bf31-4f1b-b6b4-2ae65e5d377a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameObject\Character\CharacterAction\Item">
+      <UniqueIdentifier>{4908e9ab-080b-47ec-8397-27d34b3cc21b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="source\main.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\FpsControll.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\InputManager.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\GameCommon.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\SoundManager.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\GameManager.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\SceneManager.cpp">
+      <Filter>ソース ファイル\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="source\TitleScene.cpp">
+      <Filter>ソース ファイル\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="source\MainScene.cpp">
+      <Filter>ソース ファイル\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Map.cpp">
+      <Filter>ソース ファイル\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="source\MapCreator.cpp">
+      <Filter>ソース ファイル\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="source\SingleGridMove.cpp">
+      <Filter>ソース ファイル\GameObject\Character\CharacterAction\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="source\PlayerMove.cpp">
+      <Filter>ソース ファイル\GameObject\Character\CharacterAction\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="source\MoveDown.cpp">
+      <Filter>ソース ファイル\GameObject\Character\CharacterState</Filter>
+    </ClCompile>
+    <ClCompile Include="source\MoveUp.cpp">
+      <Filter>ソース ファイル\GameObject\Character\CharacterState</Filter>
+    </ClCompile>
+    <ClCompile Include="source\MoveRight.cpp">
+      <Filter>ソース ファイル\GameObject\Character\CharacterState</Filter>
+    </ClCompile>
+    <ClCompile Include="source\MoveLeft.cpp">
+      <Filter>ソース ファイル\GameObject\Character\CharacterState</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Idle.cpp">
+      <Filter>ソース ファイル\GameObject\Character\CharacterState</Filter>
+    </ClCompile>
+    <ClCompile Include="source\_MessegeBox.cpp">
+      <Filter>ソース ファイル\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Player.cpp">
+      <Filter>ソース ファイル\GameObject\Character\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Slime.cpp">
+      <Filter>ソース ファイル\GameObject\Character\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="source\TurnManager.cpp">
+      <Filter>ソース ファイル\TurnManager</Filter>
+    </ClCompile>
+    <ClCompile Include="source\TurnAwake.cpp">
+      <Filter>ソース ファイル\TurnManager\TurnState</Filter>
+    </ClCompile>
+    <ClCompile Include="source\TurnStart.cpp">
+      <Filter>ソース ファイル\TurnManager\TurnState</Filter>
+    </ClCompile>
+    <ClCompile Include="source\TurnUpdate.cpp">
+      <Filter>ソース ファイル\TurnManager\TurnState</Filter>
+    </ClCompile>
+    <ClCompile Include="source\TurnEnd.cpp">
+      <Filter>ソース ファイル\TurnManager\TurnState</Filter>
+    </ClCompile>
+    <ClCompile Include="source\FieldManager.cpp">
+      <Filter>ソース ファイル\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Attack.cpp">
+      <Filter>ソース ファイル\GameObject\Character\CharacterState</Filter>
+    </ClCompile>
+    <ClCompile Include="source\SingleGridAttack.cpp">
+      <Filter>ソース ファイル\GameObject\Character\CharacterAction\Attack</Filter>
+    </ClCompile>
+    <ClCompile Include="source\PlayerHp.cpp">
+      <Filter>ソース ファイル\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="source\FadeManager.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\EnemyFactory.cpp">
+      <Filter>ソース ファイル\GameObject\Character\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Snake.cpp">
+      <Filter>ソース ファイル\GameObject\Character\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Mokomoko.cpp">
+      <Filter>ソース ファイル\GameObject\Character\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="source\FieldPortion.cpp">
+      <Filter>ソース ファイル\GameObject\Item\FieldItem</Filter>
+    </ClCompile>
+    <ClCompile Include="source\ItemSlot.cpp">
+      <Filter>ソース ファイル\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Inventory.cpp">
+      <Filter>ソース ファイル\GameObject\Character\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="source\InventoryPortion.cpp">
+      <Filter>ソース ファイル\GameObject\Item\InventoryItem</Filter>
+    </ClCompile>
+    <ClCompile Include="source\UseItem.cpp">
+      <Filter>ソース ファイル\GameObject\Character\CharacterAction\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Use.cpp">
+      <Filter>ソース ファイル\GameObject\Character\CharacterState</Filter>
+    </ClCompile>
+    <ClCompile Include="source\CurrentFloar.cpp">
+      <Filter>ソース ファイル\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="source\GameOver.cpp">
+      <Filter>ソース ファイル\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="source\GameClear.cpp">
+      <Filter>ソース ファイル\Scene</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="header\Animation.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="header\ResourceManager.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="header\ServiceLocator.h">
+      <Filter>ヘッダー ファイル\ServiceLocator</Filter>
+    </ClInclude>
+    <ClInclude Include="header\ProjectContext.h">
+      <Filter>ヘッダー ファイル\ServiceLocator</Filter>
+    </ClInclude>
+    <ClInclude Include="header\SceneContext.h">
+      <Filter>ヘッダー ファイル\ServiceLocator</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Observer.h">
+      <Filter>ヘッダー ファイル\Observer</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Observable.h">
+      <Filter>ヘッダー ファイル\Observer</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Disposable.h">
+      <Filter>ヘッダー ファイル\Observer</Filter>
+    </ClInclude>
+    <ClInclude Include="header\ReactiveProperty.h">
+      <Filter>ヘッダー ファイル\Observer</Filter>
+    </ClInclude>
+    <ClInclude Include="header\FpsControll.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="header\InputManager.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="header\GameCommon.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="header\SoundManager.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="header\GameManager.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="header\SceneManager.h">
+      <Filter>ヘッダー ファイル\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="header\SceneBase.h">
+      <Filter>ヘッダー ファイル\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Installer.h">
+      <Filter>ヘッダー ファイル\ServiceLocator\Installer</Filter>
+    </ClInclude>
+    <ClInclude Include="header\TitleInstaller.h">
+      <Filter>ヘッダー ファイル\ServiceLocator\Installer</Filter>
+    </ClInclude>
+    <ClInclude Include="header\ProjectInstaller.h">
+      <Filter>ヘッダー ファイル\ServiceLocator\Installer</Filter>
+    </ClInclude>
+    <ClInclude Include="header\TitleScene.h">
+      <Filter>ヘッダー ファイル\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="header\MainScene.h">
+      <Filter>ヘッダー ファイル\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="header\MainInstaller.h">
+      <Filter>ヘッダー ファイル\ServiceLocator\Installer</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Map.h">
+      <Filter>ヘッダー ファイル\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Texture.h">
+      <Filter>ヘッダー ファイル\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="header\TextureManager.h">
+      <Filter>ヘッダー ファイル\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="header\DivTexture.h">
+      <Filter>ヘッダー ファイル\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="header\IMovable.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterAction\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Character.h">
+      <Filter>ヘッダー ファイル\GameObject\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="header\CharacterData.h">
+      <Filter>ヘッダー ファイル\GameObject\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="header\GameObject.h">
+      <Filter>ヘッダー ファイル\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="header\MapCreator.h">
+      <Filter>ヘッダー ファイル\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="header\ICharacterState.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\SingleGridMove.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterAction\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="header\PlayerMove.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterAction\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="header\MoveUp.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\MoveDown.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\MoveRight.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\MoveLeft.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Idle.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\_MessageBox.h">
+      <Filter>ヘッダー ファイル\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="header\UiBase.h">
+      <Filter>ヘッダー ファイル\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Player.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="header\IEnemyActor.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Slime.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="header\TurnManager.h">
+      <Filter>ヘッダー ファイル\TurnManager</Filter>
+    </ClInclude>
+    <ClInclude Include="header\TurnState.h">
+      <Filter>ヘッダー ファイル\TurnManager\TurnState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\TurnAwake.h">
+      <Filter>ヘッダー ファイル\TurnManager\TurnState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\TurnStart.h">
+      <Filter>ヘッダー ファイル\TurnManager\TurnState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\TurnUpdate.h">
+      <Filter>ヘッダー ファイル\TurnManager\TurnState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\TurnEnd.h">
+      <Filter>ヘッダー ファイル\TurnManager\TurnState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Direction.h">
+      <Filter>ヘッダー ファイル\GameObject\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="header\IAttackable.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterAction\Attack</Filter>
+    </ClInclude>
+    <ClInclude Include="header\SingleGridAttack.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterAction\Attack</Filter>
+    </ClInclude>
+    <ClInclude Include="header\FieldManager.h">
+      <Filter>ヘッダー ファイル\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="header\IDamegable.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterAction\Damege</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Attack.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\PlayerHp.h">
+      <Filter>ヘッダー ファイル\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="header\FadeManager.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="header\EnemyFactory.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="header\EnemyId.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Snake.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Mokomoko.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="header\InventoryItem.h">
+      <Filter>ヘッダー ファイル\GameObject\Item\InventoryItem</Filter>
+    </ClInclude>
+    <ClInclude Include="header\FieldItem.h">
+      <Filter>ヘッダー ファイル\GameObject\Item\FieldItem</Filter>
+    </ClInclude>
+    <ClInclude Include="header\FieldPortion.h">
+      <Filter>ヘッダー ファイル\GameObject\Item\FieldItem</Filter>
+    </ClInclude>
+    <ClInclude Include="header\ItemData.h">
+      <Filter>ヘッダー ファイル\GameObject\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Inventory.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="header\ItemSlot.h">
+      <Filter>ヘッダー ファイル\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="header\InventoryPotion.h">
+      <Filter>ヘッダー ファイル\GameObject\Item\InventoryItem</Filter>
+    </ClInclude>
+    <ClInclude Include="header\IItemUsable.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterAction\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="header\UseItem.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterAction\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Use.h">
+      <Filter>ヘッダー ファイル\GameObject\Character\CharacterState</Filter>
+    </ClInclude>
+    <ClInclude Include="header\CurrentFloar.h">
+      <Filter>ヘッダー ファイル\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="header\GameOver.h">
+      <Filter>ヘッダー ファイル\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="header\GameClear.h">
+      <Filter>ヘッダー ファイル\Scene</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

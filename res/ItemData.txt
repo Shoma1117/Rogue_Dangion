@@ -1,0 +1,8 @@
+{
+	{
+		id: 0
+		name: ƒ|[ƒVƒ‡ƒ“
+		graphic: ./res/Portion.png
+		value: 30
+	}
+}
